@@ -1,0 +1,29 @@
+
+Rancangan Mockup WarungEsTeh
+
+1. Beranda (index.php)
+   - Header: Termasuk logo merek dan menu navigasi.
+   - Banner Utama: Gambar banner besar yang menarik, mencerminkan tema "WarungEsTeh."
+   - Bagian Pengenalan: Pengenalan singkat tentang warung, dilengkapi dengan gambar.
+   - Tampilan Menu: Menampilkan item unggulan atau kategori dari menu dalam format grid atau daftar.
+   - Tombol Aksi (CTA): Tombol seperti "Pesan Sekarang," "Lihat Menu," dll.
+   
+
+2. Halaman Manajemen Pesanan (orders.php)
+   - Header: Sama seperti di beranda dengan logo dan navigasi.
+   - Daftar Pesanan: Tabel atau grid yang menampilkan pesanan saat ini, dengan kolom ID pesanan, nama pelanggan, item yang dipesan, status, dan tombol aksi (misal, edit, hapus).
+   - Filter/Search Pesanan: Area untuk memfilter atau mencari pesanan tertentu berdasarkan status, tanggal, atau nama pelanggan.
+   - Tambah Pesanan Baru: Tombol mencolok untuk menambah pesanan baru, menuju ke formulir atau halaman lain.
+
+3. Halaman Pemrosesan Pesanan (process_order.php)
+   - Header:** Branding yang konsisten dengan beranda.
+   - **Formulir Detail Pesanan:** Formulir untuk memasukkan detail pesanan seperti nama pelanggan, item, jumlah, dan instruksi khusus.
+   - **Tombol Aksi:** Tombol untuk menyimpan, memperbarui, atau membatalkan pesanan.
+
+4. Tampilan dan Tata Letak (Direktori css/)
+   - Skema Warna Konsisten: Gunakan skema warna yang mencerminkan identitas merek "WarungEsTeh."
+   - Desain Responsif:Pastikan tata letak responsif untuk berbagai ukuran layar, terutama untuk pengguna mobile.
+
+5. Interaktivitas (Direktori js/)
+   - Validasi Formulir: Gunakan JavaScript untuk validasi formulir di orders.php dan process_order.php agar memastikan field yang diperlukan terisi dan data diformat dengan benar.
+   - Elemen Interaktif: Tingkatkan pengalaman pengguna dengan scrolling yang halus.
